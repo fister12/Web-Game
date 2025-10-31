@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spot the Difference</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top-bar">
+    <h1 id="gameTitle">Spot the Difference</h1>
+    <div class="status-bar">
+        <div class="status-item">Score: <span id="score">0</span>/<span id="totalDifferences">0</span></div>
+        <div class="status-item">Time: <span id="timer">00:00</span></div>
+        <div class="status-item">Level: <span id="levelIndicator">-</span></div>
+        <button id="settingsToggle" type="button" class="primary-button">Settings</button>
+    </div>
+</header>
+<main>
+    <section class="game-area" aria-live="polite">
+        <div class="image-wrapper" data-side="left">
+            <img id="leftImage" alt="Left game image">
+            <div class="overlay" id="leftOverlay"></div>
+        </div>
+        <div class="image-wrapper" data-side="right">
+            <img id="rightImage" alt="Right game image">
+            <div class="overlay" id="rightOverlay"></div>
+        </div>
+    </section>
+    <section id="message" class="message" role="status"></section>
+    <section id="summaryPanel" class="summary hidden" aria-live="polite">
+        <h2 id="summaryTitle">Level Summary</h2>
+        <p id="summaryDescription"></p>
+        <ol id="summaryList" class="summary-list"></ol>
+        <p id="summaryTotal" class="summary-total"></p>
+        <button id="restartButton" type="button" class="primary-button">Play Again</button>
+    </section>
+</main>
+<section id="settingsPanel" class="settings hidden" aria-hidden="true">
+    <div class="settings-content" role="dialog" aria-modal="true" aria-labelledby="settingsTitleLabel">
+        <div class="settings-header">
+            <h2 id="settingsTitleLabel">Level Settings</h2>
+            <button id="closeSettings" type="button" class="icon-button" aria-label="Close settings">&times;</button>
+        </div>
+        <form id="settingsForm" novalidate>
+            <fieldset>
+                <legend>Images</legend>
+                <label>
+                    Level title
+                    <input type="text" id="settingsTitle" required>
+                </label>
+                <label>
+                    Left image path
+                    <input type="text" id="settingsImage1" required>
+                </label>
+                <label>
+                    Right image path
+                    <input type="text" id="settingsImage2" required>
+                </label>
+                <div class="inline-inputs">
+                    <label>
+                        Image width (px)
+                        <input type="number" id="settingsImageWidth" min="1" required>
+                    </label>
+                    <label>
+                        Image height (px)
+                        <input type="number" id="settingsImageHeight" min="1" required>
+                    </label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Differences</legend>
+                <div id="differencesList" class="differences-list"></div>
+                <button type="button" id="addDifference" class="secondary-button">Add Difference</button>
+            </fieldset>
+            <div class="settings-actions">
+                <button type="submit" class="primary-button">Apply Changes</button>
+                <label class="file-input">
+                    Import JSON
+                    <input type="file" id="importConfig" accept="application/json">
+                </label>
+                <button type="button" id="exportConfig" class="secondary-button">Export JSON</button>
+            </div>
+        </form>
+        <p class="settings-help">Coordinates reference the original image size. Changes apply to the current level; click "Apply Changes" to reload it.</p>
+    </div>
+</section>
+<script src="script.js" type="module"></script>
+</body>
+</html>

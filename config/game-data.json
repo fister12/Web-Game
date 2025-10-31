@@ -1,0 +1,58 @@
+{
+    "gameTitle": "Garden Detective",
+    "summaryTitle": "Garden Detective Summary",
+    "summaryDescription": "Here's how you did across every garden scene.",
+    "levels": [
+        {
+            "id": "backyard",
+            "title": "Backyard Spotter",
+            "images": {
+                "image1": "assets/image1.svg",
+                "image2": "assets/image2.svg"
+            },
+            "imageSize": {
+                "width": 800,
+                "height": 500
+            },
+            "differences": [
+                { "id": "sun-color", "x": 70, "y": 40, "width": 140, "height": 140 },
+                { "id": "door-shade", "x": 340, "y": 280, "width": 120, "height": 140 },
+                { "id": "sky-bird", "x": 560, "y": 100, "width": 120, "height": 80 }
+            ]
+        },
+        {
+            "id": "city-sunrise",
+            "title": "City Sunrise",
+            "images": {
+                "image1": "assets/level2-left.svg",
+                "image2": "assets/level2-right.svg"
+            },
+            "imageSize": {
+                "width": 800,
+                "height": 500
+            },
+            "differences": [
+                { "id": "sun-tone", "x": 60, "y": 40, "width": 100, "height": 100 },
+                { "id": "tower-window", "x": 330, "y": 210, "width": 120, "height": 70 },
+                { "id": "tree-fruit", "x": 560, "y": 200, "width": 140, "height": 150 }
+            ]
+        },
+        {
+            "id": "campfire-night",
+            "title": "Campfire Night",
+            "images": {
+                "image1": "assets/level3-left.svg",
+                "image2": "assets/level3-right.svg"
+            },
+            "imageSize": {
+                "width": 800,
+                "height": 500
+            },
+            "differences": [
+                { "id": "moon-crater", "x": 110, "y": 45, "width": 70, "height": 60 },
+                { "id": "tent-door", "x": 350, "y": 260, "width": 140, "height": 120 },
+                { "id": "fire-shape", "x": 520, "y": 250, "width": 120, "height": 150 }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+    <rect width="800" height="500" fill="#1e293b" />
+    <rect y="300" width="800" height="200" fill="#0f172a" />
+    <circle cx="120" cy="90" r="55" fill="#facc15" />
+    <circle cx="145" cy="70" r="15" fill="#fde68a" />
+    <g fill="#64748b">
+        <polygon points="80 320 220 180 360 320" />
+        <polygon points="300 330 460 190 620 330" />
+        <polygon points="540 340 700 210 820 340" />
+    </g>
+    <g transform="translate(280 220)">
+        <polygon points="120 0 0 130 240 130" fill="#f97316" />
+        <polygon points="120 0 120 130 240 130" fill="#fb923c" />
+        <polygon points="120 40 160 130 80 130" fill="#0ea5e9" />
+    </g>
+    <g transform="translate(560 300)">
+        <ellipse cx="0" cy="90" rx="70" ry="18" fill="#1e293b" opacity="0.6" />
+        <rect x="-55" y="86" width="110" height="10" fill="#92400e" />
+        <rect x="-50" y="82" width="20" height="18" fill="#b45309" transform="rotate(-12)" />
+        <rect x="30" y="82" width="20" height="18" fill="#b45309" transform="rotate(12)" />
+        <polygon points="0 0 24 70 -24 70" fill="#f97316" />
+        <polygon points="0 20 16 70 -16 70" fill="#facc15" />
+    </g>
+    <g fill="#f8fafc">
+        <circle cx="420" cy="70" r="3" />
+        <circle cx="480" cy="120" r="2" />
+        <circle cx="520" cy="60" r="2.5" />
+        <circle cx="600" cy="90" r="2" />
+        <circle cx="680" cy="60" r="3" />
+    </g>
+</svg>
